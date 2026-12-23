@@ -1,0 +1,11 @@
+.parol {
+  border: 2px solid red;
+  width: 100px;
+  height: 50px;
+  background-color: green;
+  transition: all 2s;
+}
+
+.parol:hover {
+  transform: translateY(-10px);
+}
